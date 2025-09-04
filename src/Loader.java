@@ -3,9 +3,8 @@ public class Loader {
 
     //TODO 5.2. Создайте в гл.классе Loader метод генерации котёнка private static Cat getKitten() с весом 1100 грамм
     // TODO 5.2. In the main class Loader, create a method for generating a kitten private static Cat getKitten() with a weight of 1100 grams
-    private static Cat getKitten()
-    {
-        return new Cat (1100);
+    private static Cat getKitten() {
+        return new Cat(1100);
     }
 
     public static void main(String[] args) {
